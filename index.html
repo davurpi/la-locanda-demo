@@ -73,7 +73,7 @@ section{padding:80px 0}
 .plato{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid var(--linea)}
 .plato .n{flex:1;font-weight:600}
 .precios{display:flex;gap:6px}
-.anadir{background:rgba(255,255,255,.4);border:1px solid #2a1a12;color:#2a1a12;border-radius:30px;padding:7px 12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.anadir{background:rgba(255,255,255,.4);border:1px solid #2a1a12;color:#2a1a12;border-radius:30px;padding:7px 12px;font-weight:700;white-space:nowrap;display:inline-block}
 .anadir:hover{border-color:var(--naranja);color:var(--naranja)}
 .anadir small{color:#6b5444;font-weight:600}
 .pedido{color:var(--texto);margin-top:40px;background:var(--panel);border:1px solid var(--linea);border-radius:22px;padding:26px;max-width:640px}
@@ -143,7 +143,7 @@ dialog button{position:absolute;top:8px;right:8px;width:40px;height:40px;border-
     <h1 data-es="La posada<br><span>de los sabores.</span>" data-ca="La fonda<br><span>dels sabors.</span>"></h1>
     <p data-es="Cocina italiana de verdad: pasta fresca casera, pizzas, risottos y carnes y pescados a la brasa. En El Vendrell." data-ca="Cuina italiana de debò: pasta fresca casolana, pizzes, risottos i carns i peixos a la brasa. Al Vendrell."></p>
     <div class="botones">
-      <a class="btn naranja" href="#carta" data-es="Ver la carta y pedir" data-ca="Veure la carta i demanar"></a>
+      <a class="btn naranja" href="#carta" data-es="Ver la carta" data-ca="Veure la carta"></a>
       <a class="btn borde" id="reservar" target="_blank" rel="noopener" data-es="Reservar mesa" data-ca="Reservar taula"></a>
       <a class="btn borde tel" data-es="Llamar" data-ca="Trucar"></a>
     </div>
@@ -191,12 +191,12 @@ dialog button{position:absolute;top:8px;right:8px;width:40px;height:40px;border-
 
 <section id="carta"><div class="wrap">
   <p class="ceja" data-es="Carta" data-ca="Carta"></p>
-  <h2 data-es="Elige y pide para llevar" data-ca="Tria i demana per emportar"></h2>
-  <p class="sub" data-es="Toca un precio para añadirlo a tu pedido. Las sugerencias y los productos de temporada (como los boletus) cambian. Consulta los alérgenos al pedir." data-ca="Toca un preu per afegir-lo a la comanda. Els suggeriments i els productes de temporada (com els bolets) canvien. Consulta els al·lèrgens en demanar."></p>
+  <h2 data-es="Nuestra carta" data-ca="La nostra carta"></h2>
+  <p class="sub" data-es="Para pedir para llevar o reservar, llámanos: te atendemos encantados. Las sugerencias y los productos de temporada (como los boletus) cambian. Consulta los alérgenos al pedir." data-ca="Per demanar per emportar o reservar, truca'ns: t'atendrem encantats. Els suggeriments i els productes de temporada (com els bolets) canvien. Consulta els al·lèrgens en demanar."></p>
   <div class="pestanas" id="pestanas" role="tablist"></div>
   <div class="carta" id="lista"></div>
 
-  <form class="pedido oscuro" id="pedido">
+  <form class="pedido oscuro" id="pedido" hidden>
     <h3 data-es="Tu pedido para llevar" data-ca="La teva comanda per emportar"></h3>
     <div id="cesta"></div>
     <div class="total"><span>Total</span><span id="total"></span></div>
@@ -261,7 +261,7 @@ function pintarCarta() {
   $("lista").innerHTML = c.platos.map((p, n) => {
     const f = p[6], d = p[4 + i()];
     const mini = f ? `<button type="button" class="mini" data-foto="img/${f}.jpg" aria-label="${p[i()]}"><img loading="lazy" src="img/${f}-mini.jpg" alt="${p[i()]}"></button>` : "";
-    return `<div class="plato${f ? "" : " sf"}">${mini}<span class="n">${p[i()]}${d ? `<small>${d}</small>` : ""}</span><span class="precios"><button type="button" class="anadir" data-k="${grupo}-${n}-0" aria-label="${t("Añadir","Afegir")} ${p[i()]}">${euros(p[2])} +</button></span></div>`;
+    return `<div class="plato${f ? "" : " sf"}">${mini}<span class="n">${p[i()]}${d ? `<small>${d}</small>` : ""}</span><span class="precios"><span class="anadir">${euros(p[2])}</span></span></div>`;
   }).join("");
 }
 
