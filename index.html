@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Locanda dei Sapori · Trattoria y pizzería italiana en El Vendrell</title>
+<meta name="description" content="La Locanda dei Sapori, Carrer de Mar 10-12, El Vendrell. Pasta fresca casera, pizzas, risottos y carnes y pescados a la brasa. Carta con precios y pedidos para llevar.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1e120c">
+<link rel="icon" href="img/icono.png">
+<style>
+:root{--negro:#f6eedd;--panel:#ecdfc4;--linea:#2a1a1230;--texto:#2a1a12;--suave:#6b5444;--naranja:#b3201f;--sobre:#fff;--rojo:#b3201f;--verde:#1f9d55}
+.oscuro{--negro:#1e120c;--panel:#2a1a12;--linea:#4a3427;--texto:#f6eedd;--suave:#c9b59a;--naranja:#f0b44c;--sobre:#2a1a12;--rojo:#f0b44c;color:var(--texto)}
+.cuadros{height:16px;background:conic-gradient(#b3201f 25%,#fff 0 50%,#b3201f 0 75%,#fff 0) 0 0/32px 32px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--negro);color:var(--texto);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em}
+h2{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;color:var(--rojo);font-size:clamp(36px,5.6vw,60px);letter-spacing:-.01em;line-height:1.1}
+.ceja{color:var(--naranja);font-weight:800;text-transform:uppercase;letter-spacing:.18em;font-size:13px;margin-bottom:10px}
+.sub{color:var(--suave);max-width:36em;margin-top:12px;font-size:17px}
+header{position:sticky;top:0;z-index:30;background:#000;border-bottom:3px solid #f0b44c}
+header .wrap{display:flex;align-items:center;gap:22px;height:70px}
+.marca{margin-right:auto;display:flex;align-items:center;gap:12px;font-family:Georgia,serif;font-style:italic;font-weight:700;font-size:23px;line-height:1.1}.marca img{height:54px;width:auto;border-radius:8px}.logo-hero{width:170px;border-radius:12px;margin-bottom:18px;box-shadow:0 6px 30px rgba(0,0,0,.5)}.marca small{display:block;font-family:system-ui,sans-serif;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}.marca b{color:var(--naranja)}
+nav{display:flex;gap:22px;font-weight:600;font-size:15px}
+nav a:hover{color:var(--naranja)}
+.idioma{background:none;color:var(--texto);border:1px solid #555;border-radius:30px;padding:6px 14px;font-weight:700;cursor:pointer}
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;isolation:isolate;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:zoom 18s ease-out both}
+@keyframes zoom{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.25) 65%),linear-gradient(0deg,#1e120c,transparent 45%)}
+.hero .wrap{width:100%;padding-bottom:54px;padding-top:80px}
+h1{font-size:clamp(44px,8.6vw,100px);font-weight:900;text-shadow:0 3px 30px rgba(0,0,0,.6)}
+h1 span{color:var(--naranja)}
+.hero p{font-size:19px;max-width:28em;margin-top:16px}
+.estado{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.65);border:1px solid #ffffff33;border-radius:30px;padding:7px 15px;font-size:14px;font-weight:700;margin-bottom:20px}
+.estado i{width:10px;height:10px;border-radius:50%;background:#e0453a;box-shadow:0 0 10px #e0453a}
+.estado.abierto i{background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+.botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;border:2px solid transparent;border-radius:50px;padding:14px 28px;font:800 16px system-ui,"Segoe UI",sans-serif;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.naranja{background:var(--naranja);color:var(--sobre)}
+.btn.borde{border-color:#2a1a12;color:#2a1a12;background:rgba(255,255,255,.25)}.oscuro .btn.borde{border-color:#ffffffaa;color:#fff;background:rgba(0,0,0,.3)}
+.btn.verde{background:var(--verde);color:#fff}
+.datos{border-bottom:3px solid #f0b44c;background:#1e120c}
+.datos .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.datos div{padding:22px 8px}
+.datos b{display:block;font-size:28px;color:var(--naranja);line-height:1.2}
+.datos small{color:var(--suave)}
+section{padding:80px 0}
+.mosaico{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;margin-top:34px}
+.foto{position:relative;overflow:hidden;border-radius:18px;border:0;padding:0;background:var(--panel);cursor:zoom-in;color:#fff;text-align:left;font:inherit}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.foto:hover img{transform:scale(1.07)}
+.foto span{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:800;font-size:17px}
+.grande{grid-column:span 2;grid-row:span 2}.ancha{grid-column:span 2}.alta{grid-row:span 2}
+.encargos{background:#1e120c;border-top:3px solid #f0b44c;border-bottom:3px solid #f0b44c}.encargos .menus div{background:#2a1a12}
+.encargos .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.collage img{border-radius:18px;height:100%;width:100%;object-fit:cover;aspect-ratio:1}
+.collage img:first-child{grid-column:span 2;aspect-ratio:16/9}
+.pestanas{display:flex;gap:8px;overflow-x:auto;margin:30px 0 18px;padding-bottom:6px}
+.nota{color:var(--suave);font-size:14px;margin-top:18px}.menus{display:grid;gap:12px;margin-top:26px}.menus div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;background:var(--negro);border:1px solid var(--linea);border-radius:16px;padding:16px 20px}.menus b{font-size:28px;color:var(--naranja);white-space:nowrap}.menus span{font-weight:700}.menus small{display:block;color:var(--suave);font-weight:500}
+.pestanas button{flex:none;background:#2a1a12;color:#f6eedd;border:1px solid #2a1a12;border-radius:30px;padding:10px 18px;font-weight:700;cursor:pointer}
+.pestanas button[aria-selected="true"]{background:var(--naranja);border-color:var(--naranja);color:#fff}
+.carta{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.mini{flex:none;width:76px;height:76px;border-radius:14px;overflow:hidden;border:0;padding:0;background:var(--panel);cursor:zoom-in;color:var(--suave);font-size:11px}
+.mini img{width:100%;height:100%;object-fit:cover}.n small{display:block;font-weight:400;color:var(--suave);font-size:13.5px;line-height:1.35;margin-top:2px}.plato.sf .n{padding-left:2px}
+.creditos{margin-top:22px;font-size:12px}.creditos summary{cursor:pointer}.creditos a{text-decoration:underline}
+.plato{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid var(--linea)}
+.plato .n{flex:1;font-weight:600}
+.precios{display:flex;gap:6px}
+.anadir{background:rgba(255,255,255,.4);border:1px solid #2a1a12;color:#2a1a12;border-radius:30px;padding:7px 12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.anadir:hover{border-color:var(--naranja);color:var(--naranja)}
+.anadir small{color:#6b5444;font-weight:600}
+.pedido{color:var(--texto);margin-top:40px;background:var(--panel);border:1px solid var(--linea);border-radius:22px;padding:26px;max-width:640px}
+.pedido h3{font-size:26px}
+.linea-pedido{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--linea)}
+.linea-pedido span:first-child{flex:1}
+.linea-pedido button{width:32px;height:32px;border-radius:50%;border:1px solid #564e44;background:none;color:var(--texto);font-size:18px;cursor:pointer}
+.total{display:flex;justify-content:space-between;font-size:22px;font-weight:900;margin:14px 0}
+.pedido input,.pedido textarea{width:100%;margin-top:10px;padding:13px;border:1px solid var(--linea);border-radius:10px;background:var(--negro);color:var(--texto);font:inherit;color-scheme:dark}
+.pedido .btn{width:100%;margin-top:14px}
+#error{color:#ff8a7a;font-weight:700;margin-top:8px;min-height:1.3em}
+.donde .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:40px}
+table{width:100%;border-collapse:collapse;margin:22px 0}
+td{padding:10px 2px;border-bottom:1px solid var(--linea)}td+td{text-align:right}
+tr.hoy{color:var(--naranja);font-weight:800}
+.mapa{min-height:420px;border-radius:22px;overflow:hidden;background:#efe1c3;border:1px solid var(--linea);display:grid;place-items:center;text-align:center;padding:20px}
+.mapa iframe{width:100%;height:460px;border:0}.mapa.puesto{padding:0;display:block}
+footer{border-top:3px solid #f0b44c;background:#000;padding:44px 0 110px;text-align:center;color:var(--suave);font-size:14px}
+footer img{height:84px;margin:0 auto 14px;border-radius:14px}
+#aviso{background:#000;color:#f0b44c;font-size:13px;font-weight:700;text-align:center;padding:6px 12px}
+.flotante{position:fixed;right:18px;bottom:18px;z-index:40;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.flotante[hidden]{display:none}
+.barra{display:none}
+dialog{border:0;background:transparent;max-width:min(94vw,1000px);max-height:92vh;margin:auto;overflow:visible}
+dialog::backdrop{background:rgba(0,0,0,.92)}
+dialog img{max-height:86vh;border-radius:14px}
+dialog button{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:0;background:#000c;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:820px){
+  nav{display:none}
+  .hero{min-height:78vh}
+  .hero::after{background:linear-gradient(0deg,#1e120c 4%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.15))}
+  .datos .wrap{grid-template-columns:1fr 1fr}
+  .mosaico{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .encargos .wrap,.carta,.donde .wrap{grid-template-columns:1fr}
+  .plato{display:grid;grid-template-columns:76px 1fr;row-gap:6px}
+  .plato.sf{grid-template-columns:1fr}
+  .mini{grid-row:span 2}
+  .precios{flex-wrap:wrap}
+  .pestanas{margin-right:-20px}
+  section{padding:56px 0}
+  .barra{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;bottom:0;left:0;right:0;z-index:30;background:#000;border-top:1px solid var(--linea)}
+  .barra a{text-align:center;padding:14px 4px;font-weight:800;font-size:14px}
+  .flotante{right:12px;left:12px;bottom:60px;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="oscuro" id="aviso" data-es="Propuesta de web para La Locanda dei Sapori · Carta y precios de vuestra carta digital, pendientes de confirmar" data-ca="Proposta de web per a La Locanda dei Sapori · Carta i preus de la vostra carta digital, pendents de confirmar"></div>
+
+<header class="oscuro"><div class="wrap">
+  <a class="marca" href="#"><img src="img/icono.png" alt="" style="height:50px;border-radius:50%"><span><small data-es="Trattoria · Pizzeria" data-ca="Trattoria · Pizzeria"></small>La Locanda dei Sapori</span></a>
+  <nav>
+    <a href="#platos" data-es="Nuestra cocina" data-ca="La nostra cuina"></a>
+    <a href="#posada" data-es="La posada" data-ca="La fonda"></a>
+    <a href="#carta" data-es="Carta" data-ca="Carta"></a>
+    <a href="#donde" data-es="Dónde estamos" data-ca="On som"></a>
+  </nav>
+  <button class="idioma" id="idioma">CAT</button>
+</div></header>
+<div class="cuadros"></div>
+
+<div class="hero oscuro">
+  <img src="img/calamarata.jpg" alt="Calamarata ai frutti di mare de La Locanda dei Sapori">
+  <div class="wrap">
+    <span class="estado" id="estado"><i></i><span></span></span>
+    <h1 data-es="La posada<br><span>de los sabores.</span>" data-ca="La fonda<br><span>dels sabors.</span>"></h1>
+    <p data-es="Cocina italiana de verdad: pasta fresca casera, pizzas, risottos y carnes y pescados a la brasa. En El Vendrell." data-ca="Cuina italiana de debò: pasta fresca casolana, pizzes, risottos i carns i peixos a la brasa. Al Vendrell."></p>
+    <div class="botones">
+      <a class="btn naranja" href="#carta" data-es="Ver la carta y pedir" data-ca="Veure la carta i demanar"></a>
+      <a class="btn borde" id="reservar" target="_blank" rel="noopener" data-es="Reservar mesa" data-ca="Reservar taula"></a>
+      <a class="btn borde tel" data-es="Llamar" data-ca="Trucar"></a>
+    </div>
+  </div>
+</div>
+
+<div class="datos oscuro"><div class="wrap">
+  <div><b id="nota"></b><small id="resenas"></small></div>
+  <div><b data-es="Pasta fresca" data-ca="Pasta fresca"></b><small data-es="de producción propia" data-ca="de producció pròpia"></small></div>
+  <div><b data-es="A la brasa" data-ca="A la brasa"></b><small data-es="carnes y pescados" data-ca="carns i peixos"></small></div>
+  <div><b data-es="Pizzas" data-ca="Pizzes"></b><small data-es="desde 12,90 €" data-ca="des de 12,90 €"></small></div>
+</div></div>
+
+<section id="platos"><div class="wrap">
+  <p class="ceja" data-es="Recién salido de la cocina" data-ca="Acabat de sortir de la cuina"></p>
+  <h2 data-es="Esto es lo que te vas a comer" data-ca="Això és el que et menjaràs"></h2>
+  <div class="mosaico">
+    <button class="foto grande"><img loading="lazy" src="img/nero-seppia.jpg" alt=""><span data-es="Tagliatelle al nero di seppia con zamburiñas y burrata" data-ca="Tagliatelle al nero di seppia amb zamburinyes i burrata"></span></button>
+    <button class="foto ancha"><img loading="lazy" src="img/carne.jpg" alt=""><span data-es="Carne a la brasa con patatas" data-ca="Carn a la brasa amb patates"></span></button>
+    <button class="foto"><img loading="lazy" src="img/pizza.jpg" alt=""><span data-es="Pizza Napoletana" data-ca="Pizza Napoletana"></span></button>
+    <button class="foto alta"><img loading="lazy" src="img/mango-burrata.jpg" alt=""><span data-es="Ensalada de mango, burrata y jamón ibérico" data-ca="Amanida de mango, burrata i pernil ibèric"></span></button>
+    <button class="foto ancha"><img loading="lazy" src="img/vongole.jpg" alt=""><span data-es="Spaghetti con le vongole" data-ca="Spaghetti amb cloïsses"></span></button>
+    <button class="foto"><img loading="lazy" src="img/tarta.jpg" alt=""><span data-es="Tarta de queso casera" data-ca="Pastís de formatge casolà"></span></button>
+  </div>
+</div></section>
+
+<section class="encargos oscuro" id="posada"><div class="wrap">
+  <div>
+    <p class="ceja" data-es="La posada de los sabores" data-ca="La fonda dels sabors"></p>
+    <h2 data-es="Se cocina pensando en alguien" data-ca="Es cuina pensant en algú"></h2>
+    <p class="sub" data-es="«Si cucina sempre pensando a qualcuno, altrimenti stai solo preparando da mangiare.» Así se vive en La Locanda: producto fresco, pasta hecha en casa y brasa de carbón. Aquí no se prepara comida: se cocina para ti." data-ca="«Si cucina sempre pensando a qualcuno, altrimenti stai solo preparando da mangiare.» Així es viu a La Locanda: producte fresc, pasta feta a casa i brasa de carbó."></p>
+    <div class="menus">
+      <div><span data-es="Pasta fresca de producción propia" data-ca="Pasta fresca de producció pròpia"></span><b>15,90 €</b></div>
+      <div><span data-es="Carnes y pescados a la brasa" data-ca="Carns i peixos a la brasa"></span><b>24,90 €</b></div>
+      <div><span data-es="Pizzas, calzoni y focacce" data-ca="Pizzes, calzoni i focacce"></span><b>12,50 €</b></div>
+    </div>
+    <p class="nota" data-es="Precios «desde». Carta de vinos italianos y nacionales en el local." data-ca="Preus «des de». Carta de vins italians i nacionals al local."></p>
+  </div>
+  <div class="collage">
+    <img loading="lazy" src="img/horno.jpg" alt="El horno y la posada de La Locanda">
+    <img loading="lazy" src="img/sala1.jpg" alt="Sala del restaurante">
+    <img loading="lazy" src="img/sala2.jpg" alt="Mesa larga del restaurante">
+  </div>
+</div></section>
+
+<section id="carta"><div class="wrap">
+  <p class="ceja" data-es="Carta" data-ca="Carta"></p>
+  <h2 data-es="Elige y pide para llevar" data-ca="Tria i demana per emportar"></h2>
+  <p class="sub" data-es="Toca un precio para añadirlo a tu pedido. Las sugerencias y los productos de temporada (como los boletus) cambian. Consulta los alérgenos al pedir." data-ca="Toca un preu per afegir-lo a la comanda. Els suggeriments i els productes de temporada (com els bolets) canvien. Consulta els al·lèrgens en demanar."></p>
+  <div class="pestanas" id="pestanas" role="tablist"></div>
+  <div class="carta" id="lista"></div>
+
+  <form class="pedido oscuro" id="pedido">
+    <h3 data-es="Tu pedido para llevar" data-ca="La teva comanda per emportar"></h3>
+    <div id="cesta"></div>
+    <div class="total"><span>Total</span><span id="total"></span></div>
+    <input id="nombre" required data-ph-es="Tu nombre" data-ph-ca="El teu nom">
+    <input id="hora" type="time" required aria-label="Hora">
+    <textarea id="notas" rows="2" data-ph-es="Notas (alergias, sin cebolla…)" data-ph-ca="Notes (al·lèrgies, sense ceba…)"></textarea>
+    <button class="btn verde" data-es="Enviar pedido por WhatsApp" data-ca="Enviar comanda per WhatsApp"></button>
+    <p id="error" role="alert"></p>
+  </form>
+</div></section>
+
+<section class="donde" id="donde" style="padding-top:20px"><div class="wrap">
+  <div>
+    <p class="ceja" data-es="Te esperamos" data-ca="T'esperem"></p>
+    <h2 data-es="Ven a vernos" data-ca="Vine a veure'ns"></h2>
+    <table id="horario"></table>
+    <p id="dir"></p>
+    <p><a class="tel" id="telTexto"></a></p>
+    <div class="botones"><a class="btn naranja" id="llegar" target="_blank" rel="noopener" data-es="Cómo llegar" data-ca="Com arribar-hi"></a></div>
+  </div>
+  <div class="mapa" id="mapa"><div>
+    <button class="btn borde" id="verMapa" data-es="Ver el mapa" data-ca="Veure el mapa"></button>
+    <p class="sub" data-es="Al abrirlo se carga Google Maps." data-ca="En obrir-lo es carrega Google Maps."></p>
+  </div></div>
+</div></section>
+
+<div class="cuadros"></div>
+<footer class="oscuro"><div class="wrap">
+  <img src="img/icono.png" alt="La Locanda dei Sapori" style="border-radius:50%;height:84px;width:84px">
+  <p><strong>La Locanda dei Sapori</strong> · Trattoria · Pizzeria</p>
+  <p id="pieDir"></p>
+  <p><a id="fb" target="_blank" rel="noopener">Facebook</a></p>
+</div></footer>
+
+<a class="btn naranja flotante" id="flotante" href="#pedido" hidden></a>
+<div class="barra oscuro">
+  <a class="tel" data-es="Llamar" data-ca="Trucar"></a>
+  <a href="#carta" data-es="Carta" data-ca="Carta"></a>
+  <a href="#donde" data-es="Cómo ir" data-ca="Com anar-hi"></a>
+</div>
+<dialog id="visor"><button aria-label="Cerrar">×</button><img alt=""></dialog>
+
+<script src="datos.js?v=1"></script>
+<script>
+const L = window.LOCAL, $ = id => document.getElementById(id), todos = s => document.querySelectorAll(s);
+let idioma = "es", grupo = 0;
+const cesta = new Map(); // clave "grupo-plato-tamaño" -> cantidad
+const DIAS = {es:["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"], ca:["Diumenge","Dilluns","Dimarts","Dimecres","Dijous","Divendres","Dissabte"]};
+const t = (es, ca) => idioma === "es" ? es : ca;
+const euros = n => n.toFixed(2).replace(".", ",") + " €";
+const i = () => idioma === "es" ? 0 : 1;
+const wa = texto => `https://wa.me/${L.pedidosReales ? L.whatsapp : ""}?text=${encodeURIComponent((L.demo ? t("(MENSAJE DE PRUEBA desde la web de muestra: no preparéis ni reservéis nada)", "(MISSATGE DE PROVA des del web de mostra: no prepareu ni reserveu res)") + "\n" : "") + texto)}`;
+
+function articulo(clave) {
+  const [g, p] = clave.split("-").map(Number), plato = L.carta[g].platos[p];
+  return {nombre: plato[i()], precio: plato[2]};
+}
+
+function pintarCarta() {
+  $("pestanas").innerHTML = L.carta.map((c, n) => `<button type="button" role="tab" aria-selected="${n===grupo}" data-g="${n}">${c[idioma]}</button>`).join("");
+  const c = L.carta[grupo];
+  $("lista").innerHTML = c.platos.map((p, n) => {
+    const f = p[6], d = p[4 + i()];
+    const mini = f ? `<button type="button" class="mini" data-foto="img/${f}.jpg" aria-label="${p[i()]}"><img loading="lazy" src="img/${f}-mini.jpg" alt="${p[i()]}"></button>` : "";
+    return `<div class="plato${f ? "" : " sf"}">${mini}<span class="n">${p[i()]}${d ? `<small>${d}</small>` : ""}</span><span class="precios"><button type="button" class="anadir" data-k="${grupo}-${n}-0" aria-label="${t("Añadir","Afegir")} ${p[i()]}">${euros(p[2])} +</button></span></div>`;
+  }).join("");
+}
+
+function pintarCesta() {
+  let total = 0, unidades = 0, html = "";
+  for (const [k, q] of cesta) {
+    const a = articulo(k); total += a.precio * q; unidades += q;
+    html += `<div class="linea-pedido"><span>${q} × ${a.nombre}</span><span>${euros(a.precio*q)}</span><button type="button" data-menos="${k}" aria-label="${t("Quitar uno","Treure'n un")}">−</button></div>`;
+  }
+  $("cesta").innerHTML = html || `<p class="sub">${t("Aún no has añadido nada.","Encara no has afegit res.")}</p>`;
+  $("total").textContent = euros(total);
+  $("flotante").textContent = t(`Ver pedido (${unidades}) · ${euros(total)}`, `Veure comanda (${unidades}) · ${euros(total)}`);
+  $("flotante").dataset.hay = unidades ? "1" : "";
+  flotante();
+}
+
+let formularioALaVista = false;
+function flotante() { $("flotante").hidden = !$("flotante").dataset.hay || formularioALaVista; }
+new IntersectionObserver(e => { formularioALaVista = e[0].isIntersecting; flotante(); }).observe($("pedido"));
+
+function ahora() {
+  const p = new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/Madrid", weekday:"short", hour:"2-digit", minute:"2-digit", hour12:false}).formatToParts(new Date());
+  const v = k => p.find(x => x.type === k).value;
+  return {dia:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(v("weekday")), hora:+v("hour") % 24 + v("minute") / 60};
+}
+
+const hh = n => Math.floor(n) + ":" + (n % 1 ? String(Math.round((n % 1) * 60)).padStart(2, "0") : "00");
+function estado() {
+  const {dia, hora} = ahora(), hoy = L.horario[dia] || [];
+  const abierta = hoy.find(r => hora >= r[0] && hora < r[1]);
+  let texto;
+  if (abierta) texto = t(`Abierto ahora · hasta las ${hh(abierta[1])}`, `Obert ara · fins a les ${hh(abierta[1])}`);
+  else {
+    let sig = null, n = 0;
+    for (; n < 8 && !sig; n++) sig = (L.horario[(dia + n) % 7] || []).find(r => n > 0 || r[0] > hora) || null;
+    n--; const d = (dia + n) % 7;
+    const cuando = n === 0 ? t("hoy","avui") : n === 1 ? t("mañana","demà") : t("el " + DIAS.es[d].toLowerCase(), DIAS.ca[d].toLowerCase());
+    texto = t(`Cerrado · abre ${cuando} a las ${hh(sig[0])}`, `Tancat · obre ${cuando} a les ${hh(sig[0])}`);
+  }
+  $("estado").classList.toggle("abierto", !!abierta);
+  $("estado").lastElementChild.textContent = texto;
+}
+
+function pintar() {
+  document.documentElement.lang = idioma;
+  todos("[data-es]").forEach(e => e.innerHTML = e.dataset[idioma]);
+  todos("[data-ph-es]").forEach(e => e.placeholder = e.getAttribute("data-ph-" + idioma));
+  $("resenas").textContent = t(`en Google · ${L.resenas} reseñas`, `a Google · ${L.resenas} ressenyes`);
+  const hoy = ahora().dia;
+  $("horario").innerHTML = [1,2,3,4,5,6,0].map(d => `<tr class="${d===hoy?"hoy":""}"><td>${DIAS[idioma][d]}</td><td>${L.horario[d] ? L.horario[d].map(r => hh(r[0])+" – "+hh(r[1])).join(" · ") : t("Cerrado","Tancat")}</td></tr>`).join("");
+  $("idioma").textContent = idioma === "es" ? "CAT" : "CAS";
+  $("reservar").href = L.pedidosReales ? wa(t("Hola, quería reservar mesa para ___ personas el día ___ a las ___.", "Hola, volia reservar taula per a ___ persones el dia ___ a les ___.")) : "tel:+34" + L.telefono.replace(/\s/g, "");
+  if (!L.pedidosReales) $("reservar").removeAttribute("target");
+  $("error").textContent = "";
+  pintarCarta(); pintarCesta(); estado();
+}
+
+$("idioma").onclick = () => { idioma = idioma === "es" ? "ca" : "es"; pintar(); };
+$("pestanas").onclick = e => { const b = e.target.closest("[data-g]"); if (b) { grupo = +b.dataset.g; pintarCarta(); } };
+$("lista").onclick = e => {
+  const m = e.target.closest("[data-foto]");
+  if (m) { const im = $("visor").querySelector("img"); im.src = m.dataset.foto; im.alt = m.getAttribute("aria-label"); $("visor").showModal(); return; }
+  const b = e.target.closest("[data-k]"); if (!b) return;
+  cesta.set(b.dataset.k, (cesta.get(b.dataset.k) || 0) + 1); $("error").textContent = ""; pintarCesta();
+};
+$("cesta").onclick = e => {
+  const k = e.target.dataset.menos; if (!k) return;
+  cesta.get(k) > 1 ? cesta.set(k, cesta.get(k) - 1) : cesta.delete(k); pintarCesta();
+};
+
+todos(".foto").forEach(f => f.onclick = () => {
+  const im = $("visor").querySelector("img"); im.src = f.querySelector("img").src; im.alt = f.textContent; $("visor").showModal();
+});
+$("visor").onclick = e => { if (e.target.tagName !== "IMG") $("visor").close(); };
+
+$("hora").min = L.pedidoHoras[0]; $("hora").max = L.pedidoHoras[1];
+todos(".tel").forEach(a => a.href = "tel:+34" + L.telefono.replace(/\s/g, ""));
+$("telTexto").textContent = L.telefono;
+$("nota").textContent = "★ " + L.nota;
+$("dir").textContent = `${L.direccion}, ${L.cp} ${L.ciudad}`;
+$("pieDir").textContent = `${L.direccion}, ${L.cp} ${L.ciudad}`;
+$("fb").href = L.facebook;
+$("llegar").href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(L.mapa);
+$("verMapa").onclick = () => {
+  $("mapa").classList.add("puesto");
+  $("mapa").innerHTML = `<iframe title="Mapa" src="https://www.google.com/maps?q=${encodeURIComponent(L.mapa)}&output=embed"></iframe>`;
+};
+if (!L.demo) { $("aviso").remove(); document.querySelector('meta[name="robots"]').remove(); }
+
+function mensajePedido() {
+  const lineas = [...cesta].map(([k, q]) => `• ${q} × ${articulo(k).nombre}`);
+  return [t("Hola, quiero pedir para llevar:", "Hola, vull demanar per emportar:"), ...lineas, "Total: " + $("total").textContent,
+    t("Nombre: ", "Nom: ") + $("nombre").value.trim(), t("Recojo a las ", "Passo a les ") + $("hora").value, $("notas").value.trim()].filter(Boolean).join("\n");
+}
+
+$("pedido").onsubmit = e => {
+  e.preventDefault();
+  if (!cesta.size) { $("error").textContent = t("Añade algo de la carta primero.", "Afegeix alguna cosa de la carta primer."); return; }
+  window.open(wa(mensajePedido()), "_blank", "noopener");
+};
+
+pintar();
+setInterval(estado, 60000);
+</script>
+</body>
+</html>
