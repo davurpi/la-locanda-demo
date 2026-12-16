@@ -124,7 +124,7 @@ window.LOCAL = {
       null,
       "",
       "",
-      ""
+      "civet"
      ],
      [
       "Bacalao confitado con romero, cremoso de castañas y chips de boniato",
@@ -238,7 +238,7 @@ window.LOCAL = {
       null,
       "Un clásico de nuestra zona, el rey de los entrantes",
       "Un clàssic de la nostra zona, el rei dels entrants",
-      ""
+      "vitello"
      ],
      [
       "Caprese con burrata D.O.P.",
@@ -310,7 +310,7 @@ window.LOCAL = {
       null,
       "Con gambas rojas, leche de coco y mango",
       "Amb gambes vermelles, llet de coco i mango",
-      ""
+      "ceviche"
      ],
      [
       "Los mejillones de La Locanda",
@@ -406,7 +406,7 @@ window.LOCAL = {
       null,
       "",
       "",
-      ""
+      "gambas"
      ],
      [
       "Tagliatelle al nero di seppia con zamburiñas, pistachos y burrata",
@@ -493,7 +493,7 @@ window.LOCAL = {
       null,
       "",
       "",
-      ""
+      "ravioli-ragu"
      ],
      [
       "Ravioli con pomodoro",
@@ -616,7 +616,7 @@ window.LOCAL = {
       null,
       "",
       "",
-      ""
+      "lasagna"
      ],
      [
       "Risotto ai funghi porcini",
@@ -667,7 +667,7 @@ window.LOCAL = {
       null,
       "Conocido como T-bone: jugoso entrecôte y solomillo en la misma pieza",
       "Conocido como T-bone: jugoso entrecôte i solomillo en la misma pieza",
-      ""
+      "bistecca"
      ],
      [
       "Bistecca alla Fiorentina 1 kg",
@@ -676,7 +676,7 @@ window.LOCAL = {
       null,
       "Conocido como T-bone: jugoso entrecôte y solomillo en la misma pieza",
       "Conocido como T-bone: jugoso entrecôte i solomillo en la misma pieza",
-      ""
+      "bistecca"
      ],
      [
       "Entrecôte madurado a la brasa",
@@ -694,7 +694,7 @@ window.LOCAL = {
       null,
       "Jugoso corte de carne con poca grasa, tierna, hecha a la brasa, cortada y servida",
       "Jugoso corte de carn amb poca grasa, tierna, hecha a la brasa, cortada i servida",
-      ""
+      "tagliata"
      ],
      [
       "Costoletta alla milanese",
@@ -790,7 +790,7 @@ window.LOCAL = {
       null,
       "Tomate y mozzarella di bufala",
       "Tomàquet i mozzarella di bufala",
-      ""
+      "margherita"
      ],
      [
       "Prosciutto",
@@ -871,7 +871,7 @@ window.LOCAL = {
       null,
       "Tomate, mozzarella, ceps, salsiccia y parmesano",
       "Tomàquet, mozzarella, ceps, salsiccia i parmesano",
-      ""
+      "porcini"
      ],
      [
       "Diavola",
@@ -1024,7 +1024,7 @@ window.LOCAL = {
       null,
       "Stracciatella con aceite de trufa blanca, jamón ibérico y pistachos",
       "Stracciatella amb aceite de tòfona blanca, pernil ibèric i festucs",
-      ""
+      "tartufata"
      ],
      [
       "Lara (bianca)",
@@ -1096,7 +1096,7 @@ window.LOCAL = {
       null,
       "Con mortadela, rúcula, burrata, tomates secos y pistachos",
       "Amb mortadela, rúcula, burrata, tomàquets secs i festucs",
-      ""
+      "calzone"
      ],
      [
       "Focaccia classica",
